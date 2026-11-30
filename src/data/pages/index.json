@@ -1,0 +1,307 @@
+{
+  "slug": "",
+  "title": "Trang chủ - Déli",
+  "description": "Nguyên liệu pha chế đa dạng",
+  "lang": "vi",
+  "sections": [
+    {
+      "title": "Giải pháp",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Giải pháp"
+        }
+      ]
+    },
+    {
+      "title": "Nguyên liệu pha chế",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "Nguyên liệu pha chế"
+        },
+        {
+          "type": "text",
+          "text": "Nguyên liệu pha chế đa dạng"
+        },
+        {
+          "type": "text",
+          "text": "Chất lượng tạo nên khác biệt"
+        },
+        {
+          "type": "image",
+          "src": "/images/Banner_trang_chu_mua1tang1_siro_me-scaled.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/WAVE-BANNER.svg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_2.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/LOGO-1.svg",
+          "alt": ""
+        },
+        {
+          "type": "text",
+          "text": "Déli là thương hiệu nguyên liệu pha chế Việt Nam, không chỉ cung cấp nguyên liệu mà còn đồng hành cùng doanh nghiệp F&B trong phát triển ý tưởng, xây dựng công thức, tối ưu vận hành và cùng phát triển những giá trị bền vững cho nguyên liệu Việt."
+        },
+        {
+          "type": "image",
+          "src": "/images/Ban-muon-khoi-nghiep-FB_3.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Bạn muốn khởi nghiệp F&B nhưng chưa biết bắt đầu từ đâu?",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Bạn muốn khởi nghiệp F&B nhưng chưa biết bắt đầu từ đâu?"
+        },
+        {
+          "type": "text",
+          "text": "Dành cho những ai đang ấp ủ ý tưởng mở quán hoặc mới bắt đầu kinh doanh, chưa biết bắt đầu từ đâu và cần một lộ trình rõ ràng từ lựa chọn nguyên liệu, xây dựng menu, định hình concept đến vận hành ban đầu."
+        },
+        {
+          "type": "link",
+          "text": "Liên hệ ngay",
+          "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjExMDk3IiwidG9nZ2xlIjpmYWxzZX0%3D"
+        },
+        {
+          "type": "image",
+          "src": "/images/mini-leaf.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Ban-muon-toi-uu-doanh-thu-va-lam-moi-menu.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Bạn muốn tối ưu doanh thu và làm mới menu?",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Bạn muốn tối ưu doanh thu và làm mới menu?"
+        },
+        {
+          "type": "text",
+          "text": "Dành cho các chủ quán đang vận hành, muốn tìm “làn gió mới” cho menu, cập nhật món theo xu hướng, kiểm soát chi phí nguyên liệu và tối ưu quy trình pha chế để tăng hiệu quả kinh doanh mà không cần thay đổi toàn bộ mô hình."
+        },
+        {
+          "type": "link",
+          "text": "LIÊN HỆ NGAY",
+          "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjExMDk3IiwidG9nZ2xlIjpmYWxzZX0%3D"
+        },
+        {
+          "type": "image",
+          "src": "/images/Ban-dang-tim-cam-hung-de-tao-ra-mon-moi-khac-biet_1.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Bạn đang tìm cảm hứng để tạo ra món mới khác biệt?",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Bạn đang tìm cảm hứng để tạo ra món mới khác biệt?"
+        },
+        {
+          "type": "text",
+          "text": "Dành cho barista, bartender, đội ngũ R&D và chuỗi F&B cần nguồn nguyên liệu ổn định, công thức dễ ứng dụng và ý tưởng menu mới phù hợp xu hướng thị trường."
+        },
+        {
+          "type": "image",
+          "src": "/images/Image-1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Image-2.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Image-1-1.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Déli Lab – Nơi ý tưởng đồ uống được thử nghiệm và hoàn thiện",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Déli Lab – Nơi ý tưởng đồ uống được thử nghiệm và hoàn thiện"
+        },
+        {
+          "type": "text",
+          "text": "Déli Lab là không gian nghiên cứu, thử nghiệm và phát triển giải pháp ứng dụng thực tế cho ngành F&B. Được trang bị hệ thống thiết bị hiện đại cùng đội ngũ R&D giàu kinh nghiệm, Déli đồng hành cùng khách hàng trong phát triển công thức, demo món, training pha chế, xây dựng menu và tối ưu vận hành."
+        }
+      ]
+    },
+    {
+      "title": "Chuyên gia nói gì về Déli?",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Chuyên gia nói gì về Déli?"
+        },
+        {
+          "type": "image",
+          "src": "/images/iocn-tick-500x500-3.svg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Déli trong cộng đồng F&B",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Déli trong cộng đồng F&B"
+        }
+      ]
+    },
+    {
+      "title": "Các dòng sản phẩm của Déli",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Các dòng sản phẩm của Déli"
+        },
+        {
+          "type": "image",
+          "src": "/images/tra-oolong-nuong-500x500-1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/mut-cam-shadow-500x500-1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/bot-ca-phe-500x500-1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Siro-oi-hong-shadow-500x500-1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/bot-matcha-500x500-1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/BG_product.svg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/logo_dairy-queen_250x150.webp",
+          "alt": "logo_dairy-queen_250x150"
+        },
+        {
+          "type": "image",
+          "src": "/images/Logo_TCH-1.webp",
+          "alt": "Logo_TCH (1)"
+        },
+        {
+          "type": "image",
+          "src": "/images/logo_golden-gate_250x150-1.webp",
+          "alt": "logo_golden-gate_250x150 (1)"
+        },
+        {
+          "type": "image",
+          "src": "/images/logo_heritage_250x150-1.webp",
+          "alt": "logo_heritage_250x150-1"
+        },
+        {
+          "type": "image",
+          "src": "/images/logo_mi-cay-SEOUL_250x150.webp",
+          "alt": "logo_mi-cay-SEOUL_250x150"
+        },
+        {
+          "type": "image",
+          "src": "/images/LOGO-WEBSITE-DELI-AN-CAFE.webp",
+          "alt": "LOGO WEBSITE DELI-AN CAFE"
+        },
+        {
+          "type": "image",
+          "src": "/images/LOGO-WEBSITE-DELI-AN-VU.webp",
+          "alt": "LOGO WEBSITE DELI-AN VŨ"
+        },
+        {
+          "type": "image",
+          "src": "/images/LOGO-WEBSITE-DELI-BO-TO-QUAN-MOC.webp",
+          "alt": "LOGO WEBSITE DELI-BÒ TƠ QUÁN MỘC"
+        },
+        {
+          "type": "image",
+          "src": "/images/LOGO-WEBSITE-DELI-BUSAN.webp",
+          "alt": "LOGO WEBSITE DELI-BUSAN"
+        },
+        {
+          "type": "image",
+          "src": "/images/LOGO-WEBSITE-DELI-GMASTER.webp",
+          "alt": "LOGO WEBSITE DELI-GMASTER"
+        },
+        {
+          "type": "image",
+          "src": "/images/LOGO-WEBSITE-DELI-LONGWANG.webp",
+          "alt": "LOGO WEBSITE DELI-LONGWANG"
+        },
+        {
+          "type": "image",
+          "src": "/images/LOGO-WEBSITE-DELI-TIAN-LONG.webp",
+          "alt": "LOGO WEBSITE DELI-TIAN LONG"
+        },
+        {
+          "type": "image",
+          "src": "/images/Homepagehinh_nuoc_form_lien_he.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Liên hệ với Déli",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Liên hệ với Déli"
+        }
+      ]
+    }
+  ],
+  "hasForm": true
+}

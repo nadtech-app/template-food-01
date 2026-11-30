@@ -1,0 +1,436 @@
+{
+  "slug": "san_pham/siro-xoai",
+  "title": "Xoài - Déli",
+  "description": "",
+  "lang": "vi",
+  "sections": [
+    {
+      "title": "Giải pháp",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Giải pháp"
+        }
+      ]
+    },
+    {
+      "title": "Nguyên liệu pha chế",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "Nguyên liệu pha chế"
+        },
+        {
+          "type": "text",
+          "text": "Nguyên liệu pha chế đa dạng"
+        },
+        {
+          "type": "text",
+          "text": "Chất lượng tạo nên khác biệt"
+        },
+        {
+          "type": "image",
+          "src": "/images/Banner_trang_chu_mua1tang1_siro_me-scaled.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/WAVE-BANNER.svg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_2.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-XOAI_2.webp",
+          "alt": ""
+        },
+        {
+          "type": "link",
+          "text": "Siro",
+          "href": "/san_pham/siro-xoai/"
+        },
+        {
+          "type": "link",
+          "text": "Mứt",
+          "href": "/san_pham/mut-xoai/"
+        },
+        {
+          "type": "link",
+          "text": "Trà",
+          "href": "/san_pham/tra-cao-cap-tra-oolong/"
+        },
+        {
+          "type": "link",
+          "text": "Bột Trà Sữa",
+          "href": "/san_pham/bot-3in1-tra-sua-truyen-thong/"
+        },
+        {
+          "type": "link",
+          "text": "Liên hệ ngay",
+          "href": "tel:0859571638"
+        },
+        {
+          "type": "image",
+          "src": "/images/Calling_1.svg",
+          "alt": ""
+        },
+        {
+          "type": "link",
+          "text": "Xoài",
+          "href": "/san_pham/siro-xoai/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-XOAI_2.webp",
+          "alt": "Siro Xoài Déli"
+        }
+      ]
+    },
+    {
+      "title": "Xoài",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Xoài"
+        },
+        {
+          "type": "link",
+          "text": "Việt Quất",
+          "href": "/san_pham/siro-viet-quat/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-VIET-QUAT_2.webp",
+          "alt": "Siro Việt Quất Déli"
+        }
+      ]
+    },
+    {
+      "title": "Việt Quất",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Việt Quất"
+        },
+        {
+          "type": "link",
+          "text": "Vải",
+          "href": "/san_pham/siro-vai/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-VAI_2.webp",
+          "alt": "Siro Vải Déli"
+        }
+      ]
+    },
+    {
+      "title": "Vải",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Vải"
+        },
+        {
+          "type": "link",
+          "text": "Pina Colada",
+          "href": "/san_pham/siro-pina-colada/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-PINA-COLADA_2.webp",
+          "alt": "Siro Pina Colada Déli"
+        }
+      ]
+    },
+    {
+      "title": "Pina Colada",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Pina Colada"
+        },
+        {
+          "type": "link",
+          "text": "Ổi Hồng",
+          "href": "/san_pham/siro-oi-hong/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-OI-HONG_2.webp",
+          "alt": "Siro Ổi Hồng Déli"
+        }
+      ]
+    },
+    {
+      "title": "Ổi Hồng",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Ổi Hồng"
+        },
+        {
+          "type": "link",
+          "text": "Mojito",
+          "href": "/san_pham/siro-mojito/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-MOJITO_2.webp",
+          "alt": "Siro Mojito Déli"
+        }
+      ]
+    },
+    {
+      "title": "Mojito",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Mojito"
+        },
+        {
+          "type": "link",
+          "text": "Me",
+          "href": "/san_pham/siro-me/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-ME_2.webp",
+          "alt": "Siro Me Déli"
+        }
+      ]
+    },
+    {
+      "title": "Me",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Me"
+        },
+        {
+          "type": "link",
+          "text": "Kiwi",
+          "href": "/san_pham/siro-kiwi/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-KIWI_2.webp",
+          "alt": "Siro Kiwi Déli"
+        }
+      ]
+    },
+    {
+      "title": "Kiwi",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Kiwi"
+        },
+        {
+          "type": "link",
+          "text": "Đường Đen",
+          "href": "/san_pham/siro-duong-den/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-DUONG-DEN_2.webp",
+          "alt": "Siro Đường Đen Déli"
+        }
+      ]
+    },
+    {
+      "title": "Đường Đen",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Đường Đen"
+        },
+        {
+          "type": "link",
+          "text": "Dưa Lưới",
+          "href": "/san_pham/siro-dua-luoi/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-DUA-LUOI_2.webp",
+          "alt": "Siro Dưa Lưới Déli"
+        }
+      ]
+    },
+    {
+      "title": "Dưa Lưới",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Dưa Lưới"
+        },
+        {
+          "type": "link",
+          "text": "Dâu",
+          "href": "/san_pham/siro-dau/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-DAU_2.webp",
+          "alt": "Siro Dâu Déli"
+        }
+      ]
+    },
+    {
+      "title": "Dâu",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Dâu"
+        },
+        {
+          "type": "link",
+          "text": "Đào",
+          "href": "/san_pham/siro-dao/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-DAO_2.webp",
+          "alt": "Siro Đào Déli"
+        }
+      ]
+    },
+    {
+      "title": "Đào",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Đào"
+        },
+        {
+          "type": "link",
+          "text": "Chanh Vàng",
+          "href": "/san_pham/siro-chanh-vang/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-CHANH-VANG_2.webp",
+          "alt": "Siro Chanh Vàng Déli"
+        }
+      ]
+    },
+    {
+      "title": "Chanh Vàng",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Chanh Vàng"
+        },
+        {
+          "type": "link",
+          "text": "Chanh Dây",
+          "href": "/san_pham/siro-chanh-day/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-CHANH-DAY_2.webp",
+          "alt": "Siro Chanh Dây Déli"
+        }
+      ]
+    },
+    {
+      "title": "Chanh Dây",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Chanh Dây"
+        },
+        {
+          "type": "link",
+          "text": "Blue",
+          "href": "/san_pham/siro-blue/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-BLUE_2.webp",
+          "alt": "Siro Blue Déli"
+        }
+      ]
+    },
+    {
+      "title": "Blue",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Blue"
+        },
+        {
+          "type": "link",
+          "text": "Bạc Hà",
+          "href": "/san_pham/siro-bac-ha/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-SIRO-BAC-HA_2.webp",
+          "alt": "Siro Bạc Hà Déli"
+        }
+      ]
+    },
+    {
+      "title": "Bạc Hà",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Bạc Hà"
+        }
+      ]
+    },
+    {
+      "title": "Nhận tư vấn ngay",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Nhận tư vấn ngay"
+        },
+        {
+          "type": "text",
+          "text": "Đội ngũ Déli luôn sẵn sàng đồng hành cùng bạntrong phát triển menu, tối ưu vận hành và xây dựng giải pháp phù hợp cho mô hình F&B của bạn."
+        },
+        {
+          "type": "link",
+          "text": "LIÊN HỆ NGAY",
+          "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjExMDk3IiwidG9nZ2xlIjpmYWxzZX0%3D"
+        },
+        {
+          "type": "image",
+          "src": "/images/Trangsanpham_hinh_nuoc_form_lien_he.webp",
+          "alt": ""
+        }
+      ]
+    }
+  ],
+  "hasForm": false
+}

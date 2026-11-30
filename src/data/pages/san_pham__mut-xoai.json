@@ -1,0 +1,340 @@
+{
+  "slug": "san_pham/mut-xoai",
+  "title": "Xoài - Déli",
+  "description": "",
+  "lang": "vi",
+  "sections": [
+    {
+      "title": "Giải pháp",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Giải pháp"
+        }
+      ]
+    },
+    {
+      "title": "Nguyên liệu pha chế",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "Nguyên liệu pha chế"
+        },
+        {
+          "type": "text",
+          "text": "Nguyên liệu pha chế đa dạng"
+        },
+        {
+          "type": "text",
+          "text": "Chất lượng tạo nên khác biệt"
+        },
+        {
+          "type": "image",
+          "src": "/images/Banner_trang_chu_mua1tang1_siro_me-scaled.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/WAVE-BANNER.svg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_2.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-MUT-XOAI_1.webp",
+          "alt": ""
+        },
+        {
+          "type": "link",
+          "text": "Siro",
+          "href": "/san_pham/siro-xoai/"
+        },
+        {
+          "type": "link",
+          "text": "Mứt",
+          "href": "/san_pham/mut-xoai/"
+        },
+        {
+          "type": "link",
+          "text": "Trà",
+          "href": "/san_pham/tra-cao-cap-tra-oolong/"
+        },
+        {
+          "type": "link",
+          "text": "Bột Trà Sữa",
+          "href": "/san_pham/bot-3in1-tra-sua-truyen-thong/"
+        },
+        {
+          "type": "link",
+          "text": "Liên hệ ngay",
+          "href": "tel:0859571638"
+        },
+        {
+          "type": "image",
+          "src": "/images/Calling_1.svg",
+          "alt": ""
+        },
+        {
+          "type": "link",
+          "text": "Xoài",
+          "href": "/san_pham/mut-xoai/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-MUT-XOAI_1.webp",
+          "alt": "Mứt Xoài Déli"
+        }
+      ]
+    },
+    {
+      "title": "Xoài",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Xoài"
+        },
+        {
+          "type": "link",
+          "text": "Thơm",
+          "href": "/san_pham/mut-thom/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-MUT-THOM_1.webp",
+          "alt": "Mứt Thơm Déli"
+        }
+      ]
+    },
+    {
+      "title": "Thơm",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Thơm"
+        },
+        {
+          "type": "link",
+          "text": "Việt Quất",
+          "href": "/san_pham/mut-viet-quat/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-MUT-VIET-QUAT_1.webp",
+          "alt": "Mứt Việt Quất Déli"
+        }
+      ]
+    },
+    {
+      "title": "Việt Quất",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Việt Quất"
+        },
+        {
+          "type": "link",
+          "text": "Ổi Hồng",
+          "href": "/san_pham/mut-oi-hong/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-MUT-OI-HONG_1.webp",
+          "alt": "Mứt Ổi Hồng Déli"
+        }
+      ]
+    },
+    {
+      "title": "Ổi Hồng",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Ổi Hồng"
+        },
+        {
+          "type": "link",
+          "text": "Thanh Long",
+          "href": "/san_pham/mut-thanh-long/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-MUT-THANH-LONG_1.webp",
+          "alt": "Mứt Thanh Long Déli"
+        }
+      ]
+    },
+    {
+      "title": "Thanh Long",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Thanh Long"
+        },
+        {
+          "type": "link",
+          "text": "Kiwi",
+          "href": "/san_pham/mut-kiwi/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-MUT-KIWI_1.webp",
+          "alt": "Mứt Kiwi Déli"
+        }
+      ]
+    },
+    {
+      "title": "Kiwi",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Kiwi"
+        },
+        {
+          "type": "link",
+          "text": "Dâu",
+          "href": "/san_pham/mut-dau/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-MUT-DAU_1.webp",
+          "alt": "Mứt Dâu Déli"
+        }
+      ]
+    },
+    {
+      "title": "Dâu",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Dâu"
+        },
+        {
+          "type": "link",
+          "text": "Đào",
+          "href": "/san_pham/mut-dao/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-MUT-DAO_1.webp",
+          "alt": "Mứt Đào Déli"
+        }
+      ]
+    },
+    {
+      "title": "Đào",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Đào"
+        },
+        {
+          "type": "link",
+          "text": "Dâu Tằm",
+          "href": "/san_pham/mut-dau-tam/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-MUT-DAU-TAM_1.webp",
+          "alt": "Mứt Dâu Tằm Déli"
+        }
+      ]
+    },
+    {
+      "title": "Dâu Tằm",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Dâu Tằm"
+        },
+        {
+          "type": "link",
+          "text": "Cam",
+          "href": "/san_pham/mut-cam/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-MUT-CAM_1.webp",
+          "alt": "Mứt Cam Déli"
+        }
+      ]
+    },
+    {
+      "title": "Cam",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Cam"
+        },
+        {
+          "type": "link",
+          "text": "Chanh Dây",
+          "href": "/san_pham/mut-chanh-day/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-CHANH-DAY_1.webp",
+          "alt": "Mứt Chanh Dây Déli"
+        }
+      ]
+    },
+    {
+      "title": "Chanh Dây",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Chanh Dây"
+        }
+      ]
+    },
+    {
+      "title": "Nhận tư vấn ngay",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Nhận tư vấn ngay"
+        },
+        {
+          "type": "text",
+          "text": "Đội ngũ Déli luôn sẵn sàng đồng hành cùng bạntrong phát triển menu,"
+        },
+        {
+          "type": "text",
+          "text": "tối ưu vận hành và xây dựnggiải pháp phù hợp cho mô hình F&B của bạn."
+        },
+        {
+          "type": "link",
+          "text": "LIÊN HỆ NGAY",
+          "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjExMDk3IiwidG9nZ2xlIjpmYWxzZX0%3D"
+        },
+        {
+          "type": "image",
+          "src": "/images/Trangsanpham_hinh_nuoc_form_lien_he.webp",
+          "alt": ""
+        }
+      ]
+    }
+  ],
+  "hasForm": false
+}

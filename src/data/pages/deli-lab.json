@@ -1,0 +1,276 @@
+{
+  "slug": "deli-lab",
+  "title": "Déli LAB - Déli",
+  "description": "Déli Lab là không gian nghiên cứu, thử nghiệm và phát triển giải pháp ứng dụng thực tế cho ngành F&B. Được trang bị hệ thống thiết bị hiện đại cùng đội",
+  "lang": "vi",
+  "sections": [
+    {
+      "title": "",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/images/WAVE-BANNER.svg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Image-1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Image-2.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Image-1-1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Deli-barista-pha-che.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Déli Lab – Nơi ý tưởng đồ uống được thử nghiệm và hoàn thiện",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Déli Lab – Nơi ý tưởng đồ uống được thử nghiệm và hoàn thiện"
+        },
+        {
+          "type": "text",
+          "text": "Déli Lab là không gian nghiên cứu, thử nghiệm và phát triển giải pháp ứng dụng thực tế cho ngành F&B. Được trang bị hệ thống thiết bị hiện đại cùng đội ngũ R&D giàu kinh nghiệm, Déli đồng hành cùng khách hàng trong phát triển công thức, demo món, training pha chế, xây dựng menu và tối ưu vận hành."
+        },
+        {
+          "type": "link",
+          "text": "Liên hệ ngay",
+          "href": "tel:0859571638"
+        }
+      ]
+    },
+    {
+      "title": "Déli đồng hành cùng bạn",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Déli đồng hành cùng bạn"
+        }
+      ]
+    },
+    {
+      "title": "Nghiên cứu & phát triển đồ uống",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Nghiên cứu & phát triển đồ uống"
+        },
+        {
+          "type": "text",
+          "text": "Xây dựng menu phù hợp với concept thương hiệu, khách hàng mục tiêu và định hướng vận hành của từng quán."
+        }
+      ]
+    },
+    {
+      "title": "Thiết kế menu độc quyền",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Thiết kế menu độc quyền"
+        }
+      ]
+    },
+    {
+      "title": "Đào tạo & hỗ trợ vận hành",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Đào tạo & hỗ trợ vận hành"
+        }
+      ]
+    },
+    {
+      "title": "Tư vấn phát triển kinh doanh",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Tư vấn phát triển kinh doanh"
+        },
+        {
+          "type": "image",
+          "src": "/images/Doi-ngu-RD.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Hoạt động R&D",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Hoạt động R&D"
+        },
+        {
+          "type": "text",
+          "text": "Đội ngũ R&D của Déli liên tục nghiên cứu những công thức đồ uống mới phù hợp với nhu cầu vận hành thực tế. Không chỉ cập nhật xu hướng thị trường, chúng tôi còn hướng đến việc tạo ra những trải nghiệm đồ uống đặc trưng, tối ưu hóa cho từng mô hình F&B."
+        },
+        {
+          "type": "image",
+          "src": "/images/BG_DeliLab_Tu_van_va_giai_phap_1.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Tư vấn và giải pháp",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Tư vấn và giải pháp"
+        },
+        {
+          "type": "text",
+          "text": "Dành cho những ai đang tìm hiểu mở quán kinh doanh, cần được định hướng từ lựa chọn concept quán đến quy trình vận hành bài bản."
+        },
+        {
+          "type": "text",
+          "text": "Dành cho các chủ quán đã vận hành một thời gian, đang cần làm mới menu, tối ưu cost, cải thiện quy trình pha chế hoặc tìm thêm những món nước mới để tạo sức hút cho khách hàng."
+        },
+        {
+          "type": "text",
+          "text": "Dành cho barista, bartender và đội ngũ R&D cần nguồn nguyên liệu ổn định, công thức dễ ứng dụng và không gian thử nghiệm để phát triển những món uống khác biệt, mang dấu ấn riêng."
+        },
+        {
+          "type": "image",
+          "src": "/images/tra-dua-dao-500x500_1.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Workshop",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Workshop"
+        },
+        {
+          "type": "text",
+          "text": "Nơi diễn ra các workshop, sự kiện và hoạt động kết nối cộng đồng F&B được tổ chức định kỳ tại Déli Lab."
+        }
+      ]
+    },
+    {
+      "title": "Đào tạo chuyên sâu",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Đào tạo chuyên sâu"
+        },
+        {
+          "type": "text",
+          "text": "Các chương trình đào tạo chuyên sâu cùng chuyên gia trong và ngoài nước, kết hợp lý thuyết và thực hành trực tiếp tại Déli Lab."
+        }
+      ]
+    },
+    {
+      "title": "Chương trình thực hành sinh viên",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Chương trình thực hành sinh viên"
+        },
+        {
+          "type": "text",
+          "text": "Đồng hành cùng các trường đại học và sinh viên trong các hoạt động thực hành, trải nghiệm và đào tạo thực tế ngành F&B"
+        }
+      ]
+    },
+    {
+      "title": "Trải nghiệm pha chế",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Trải nghiệm pha chế"
+        },
+        {
+          "type": "text",
+          "text": "Không gian trải nghiệm dành cho những ai yêu thích pha chế, khám phá cà phê và các xu hướng đồ uống mới."
+        }
+      ]
+    },
+    {
+      "title": "Chuyên gia cùng Déli",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Chuyên gia cùng Déli"
+        },
+        {
+          "type": "text",
+          "text": "Đội ngũ R&D của Déli liên tục nghiên cứu, thử nghiệm và phát triển những công thức đồ uống mới phù hợp với xu hướng thị trường và nhu cầu vận hành thực tế. Không chỉ cập nhật xu hướng, Déli còn hướng đến việc tạo ra những trải nghiệm đồ uống mang dấu ấn riêng cho từng mô hình F&B."
+        }
+      ]
+    },
+    {
+      "title": "kết nối cùng chuyên gia déli",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "kết nối cùng chuyên gia déli"
+        },
+        {
+          "type": "text",
+          "text": "Đội ngũ Déli luôn sẵn sàng đồng hành cùng bạn trong phát triển menu, tối ưu vận hành và xây dựng giải pháp phù hợp cho mô hình F&B của mình."
+        },
+        {
+          "type": "link",
+          "text": "Tư vấn ngay",
+          "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEwMDEwIiwidG9nZ2xlIjpmYWxzZX0%3D"
+        },
+        {
+          "type": "image",
+          "src": "/images/Ket_noi_cung_chuyen_gia_deli_4.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Dang_ky_tu_van_online_cung_deli_3.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Đăng kí tư vấn online cùng Déli",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Đăng kí tư vấn online cùng Déli"
+        },
+        {
+          "type": "text",
+          "text": "Dành cho khách hàng ở xa hoặc cần hỗ trợ nhanh chóng, đội ngũ Déli có thể tư vấn online về công thức, menu, nguyên liệu và giải pháp vận hành phù hợp với mô hình kinh doanh của bạn."
+        }
+      ]
+    }
+  ],
+  "hasForm": false
+}

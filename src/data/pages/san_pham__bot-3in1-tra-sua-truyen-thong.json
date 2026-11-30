@@ -1,0 +1,240 @@
+{
+  "slug": "san_pham/bot-3in1-tra-sua-truyen-thong",
+  "title": "Trà Sữa Truyền Thống - Déli",
+  "description": "",
+  "lang": "vi",
+  "sections": [
+    {
+      "title": "Giải pháp",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Giải pháp"
+        }
+      ]
+    },
+    {
+      "title": "Nguyên liệu pha chế",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "Nguyên liệu pha chế"
+        },
+        {
+          "type": "text",
+          "text": "Nguyên liệu pha chế đa dạng"
+        },
+        {
+          "type": "text",
+          "text": "Chất lượng tạo nên khác biệt"
+        },
+        {
+          "type": "image",
+          "src": "/images/Banner_trang_chu_mua1tang1_siro_me-scaled.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/WAVE-BANNER.svg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_2.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-BOT-TRA-SUA-TRUYEN-THONG_1.webp",
+          "alt": ""
+        },
+        {
+          "type": "link",
+          "text": "Siro",
+          "href": "/san_pham/siro-xoai/"
+        },
+        {
+          "type": "link",
+          "text": "Mứt",
+          "href": "/san_pham/mut-xoai/"
+        },
+        {
+          "type": "link",
+          "text": "Trà",
+          "href": "/san_pham/tra-cao-cap-tra-oolong/"
+        },
+        {
+          "type": "link",
+          "text": "Bột Trà Sữa",
+          "href": "/san_pham/bot-3in1-tra-sua-truyen-thong/"
+        },
+        {
+          "type": "link",
+          "text": "Liên hệ ngay",
+          "href": "tel:0859571638"
+        },
+        {
+          "type": "image",
+          "src": "/images/Calling_1.svg",
+          "alt": ""
+        },
+        {
+          "type": "link",
+          "text": "Truyền Thống",
+          "href": "/san_pham/bot-3in1-tra-sua-truyen-thong/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-BOT-TRA-SUA-TRUYEN-THONG_1.webp",
+          "alt": "Bột Trà Sữa Truyền Thống Déli"
+        }
+      ]
+    },
+    {
+      "title": "Truyền Thống",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Truyền Thống"
+        },
+        {
+          "type": "link",
+          "text": "Thái Xanh",
+          "href": "/san_pham/bot-3in1-tra-sua-thai-xanh/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-BOT-TRA-SUA-THAI-XANH_1.webp",
+          "alt": "Bột Trà Sữa Thái Xanh Déli"
+        }
+      ]
+    },
+    {
+      "title": "Thái Xanh",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Thái Xanh"
+        },
+        {
+          "type": "link",
+          "text": "Thái Đỏ",
+          "href": "/san_pham/bot-3in1-tra-sua-thai-do/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-BOT-TRA-SUA-THAI-DO_1.webp",
+          "alt": "Bột Trà Sữa Thái Đỏ Déli"
+        }
+      ]
+    },
+    {
+      "title": "Thái Đỏ",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Thái Đỏ"
+        },
+        {
+          "type": "link",
+          "text": "Trà Sữa Nướng",
+          "href": "/san_pham/bot-3in1-tra-sua-nuong/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-BOT-TRA-SUA-NUONG_1.webp",
+          "alt": "Bột Trà Sữa Nướng Déli"
+        }
+      ]
+    },
+    {
+      "title": "Trà Sữa Nướng",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Trà Sữa Nướng"
+        },
+        {
+          "type": "link",
+          "text": "Matcha",
+          "href": "/san_pham/bot-3in1-tra-sua-matcha/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-BOT-TRA-SUA-MATCHA_1.webp",
+          "alt": "Bột Trà Sữa Matcha Déli"
+        }
+      ]
+    },
+    {
+      "title": "Matcha",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Matcha"
+        },
+        {
+          "type": "link",
+          "text": "Khoai Môn",
+          "href": "/san_pham/bot-3in1-tra-sua-khoai-mon/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-BOT-TRA-SUA-KHOAI-MON_1.webp",
+          "alt": "Bột Trà Sữa Khoai Môn Déli"
+        }
+      ]
+    },
+    {
+      "title": "Khoai Môn",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Khoai Môn"
+        }
+      ]
+    },
+    {
+      "title": "Nhận tư vấn ngay",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Nhận tư vấn ngay"
+        },
+        {
+          "type": "text",
+          "text": "Đội ngũ Déli luôn sẵn sàng đồng hành cùng bạntrong phát triển menu,"
+        },
+        {
+          "type": "text",
+          "text": "tối ưu vận hành và xây dựnggiải pháp phù hợp cho mô hình F&B của bạn."
+        },
+        {
+          "type": "link",
+          "text": "LIÊN HỆ NGAY",
+          "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjExMDk3IiwidG9nZ2xlIjpmYWxzZX0%3D"
+        },
+        {
+          "type": "image",
+          "src": "/images/Trangsanpham_hinh_nuoc_form_lien_he.webp",
+          "alt": ""
+        }
+      ]
+    }
+  ],
+  "hasForm": false
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "blog",
+  "title": "Blog - Déli",
+  "description": "Nguyên liệu pha chế đa dạng",
+  "lang": "vi",
+  "sections": [
+    {
+      "title": "Giải pháp",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Giải pháp"
+        }
+      ]
+    },
+    {
+      "title": "Nguyên liệu pha chế",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "Nguyên liệu pha chế"
+        },
+        {
+          "type": "text",
+          "text": "Nguyên liệu pha chế đa dạng"
+        },
+        {
+          "type": "text",
+          "text": "Chất lượng tạo nên khác biệt"
+        },
+        {
+          "type": "image",
+          "src": "/images/Banner_trang_chu_mua1tang1_siro_me-scaled.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/WAVE-BANNER.svg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_2.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Tin tức",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Tin tức"
+        },
+        {
+          "type": "image",
+          "src": "/images/UEF00134-1-scaled.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "title": "Déli đồng hành cùng sinh viên UEF trong Brew Your Future",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Déli đồng hành cùng sinh viên UEF trong Brew Your Future"
+        },
+        {
+          "type": "link",
+          "text": "Déli đồng hành cùng sinh viên UEF trong Brew Your Future",
+          "href": "/blog/tin-tuc/deli-giai-phap-nguyen-lieu-fnb-dong-hanh-cung-sinh-vien-uef/"
+        },
+        {
+          "type": "link",
+          "text": "Tháng 06/2026",
+          "href": "/2026/06/30/"
+        }
+      ]
+    }
+  ],
+  "hasForm": false
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "chinh-sach-giao-hang",
+  "title": "Chính sách giao hàng - Déli",
+  "description": "- Giao hàng miễn phí với đơn hàng tối thiếu từ 500.000 vnđ trở lên trong khu vực nội thành TP. Hồ Chí Minh.- Hỗ trợ giao chành xe đối với đơn hàng tối thiểu",
+  "lang": "vi",
+  "sections": [
+    {
+      "title": "Chính Sách Giao Hàng",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Chính Sách Giao Hàng"
+        },
+        {
+          "type": "text",
+          "text": "– Giao hàng miễn phí với đơn hàng tối thiếu từ 500.000 vnđ trở lên trong khu vực nội thành TP. Hồ Chí Minh. – Hỗ trợ giao chành xe đối với đơn hàng tối thiểu từ 1.000.000 vnđ trở lên khi quý khách đặt hàng ở khu vực ngoại thành, ngoại tỉnh. Déli miễn phí giao hàng từ kho Déli ra chành, phí vận chuyển từ chành về kho của quý khách sẽ chịu phí và do bên vận chuyển thu. – Nhân viên sẽ liên hệ trực tiếp với quý khách nếu có thay đổi."
+        },
+        {
+          "type": "text",
+          "text": "Sau khi quá trình xác minh thành công, đơn hàng sẽ được giao đến quý khách trong khoảng thời gian sau đây: – Nội thành, nội tỉnh: thời gian giao dự kiến trong vòng 24h. – Ngoại thành, ngoại tỉnh: hỗ trợ giao ra chành trong vòng 24h, thời gian nhận hàng là tùy thuộc vào chuyến xe. – Và chuyển khoản 100% đơn hàng mới giao hàng."
+        },
+        {
+          "type": "text",
+          "text": "Lưu ý: – Các đơn đặt hàng trong ngày Chủ Nhật sẽ được bắt đầu giao hàng từ ngày thứ 2 tuần kế tiếp. – Các đơn đặt hàng ngoài giờ hành chính sẽ tính thời gian bắt đầu từ sáng ngày hôm sau – Trong trường hợp khách hàng tại TP.HCM cần giao hàng nhanh trong vòng 1h-2h, nhân viên sẽ đặt dịch vụ vận chuyển, phí vận chuyển sẽ thay đổi tùy theo địa điểm nhận hàng. Và phí này khách sẽ là người thanh toán."
+        },
+        {
+          "type": "text",
+          "text": "*** Quý khách vẫn còn những câu hỏi về chính sách vận chuyển của chúng tôi?"
+        },
+        {
+          "type": "text",
+          "text": "Hãy gửi cho chúng tôi biết những vấn đề qua email: nad.duyna@gmail.com hoặc gọi ngay Hotline 0859.571.638 để nhận tư vấn trực tiếp. Xin chân thành cảm ơn."
+        },
+        {
+          "type": "link",
+          "text": "nad.duyna@gmail.com",
+          "href": "mailto:nad.duyna@gmail.com"
+        }
+      ]
+    }
+  ],
+  "hasForm": false
+}

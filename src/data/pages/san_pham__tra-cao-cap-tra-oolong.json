@@ -1,0 +1,220 @@
+{
+  "slug": "san_pham/tra-cao-cap-tra-oolong",
+  "title": "Trà Oolong - Déli",
+  "description": "",
+  "lang": "vi",
+  "sections": [
+    {
+      "title": "Giải pháp",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Giải pháp"
+        }
+      ]
+    },
+    {
+      "title": "Nguyên liệu pha chế",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 1,
+          "text": "Nguyên liệu pha chế"
+        },
+        {
+          "type": "text",
+          "text": "Nguyên liệu pha chế đa dạng"
+        },
+        {
+          "type": "text",
+          "text": "Chất lượng tạo nên khác biệt"
+        },
+        {
+          "type": "image",
+          "src": "/images/Banner_trang_chu_mua1tang1_siro_me-scaled.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/WAVE-BANNER.svg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/Anh-bia-mobile_2.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-TRA-OOLONG_1.webp",
+          "alt": ""
+        },
+        {
+          "type": "link",
+          "text": "Siro",
+          "href": "/san_pham/siro-xoai/"
+        },
+        {
+          "type": "link",
+          "text": "Mứt",
+          "href": "/san_pham/mut-xoai/"
+        },
+        {
+          "type": "link",
+          "text": "Trà",
+          "href": "/san_pham/tra-cao-cap-tra-oolong/"
+        },
+        {
+          "type": "link",
+          "text": "Bột Trà Sữa",
+          "href": "/san_pham/bot-3in1-tra-sua-truyen-thong/"
+        },
+        {
+          "type": "link",
+          "text": "Liên hệ ngay",
+          "href": "tel:0859571638"
+        },
+        {
+          "type": "image",
+          "src": "/images/Calling_1.svg",
+          "alt": ""
+        },
+        {
+          "type": "link",
+          "text": "Trà Oolong",
+          "href": "/san_pham/tra-cao-cap-tra-oolong/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-TRA-OOLONG_1.webp",
+          "alt": "Trà Oolong Déli"
+        }
+      ]
+    },
+    {
+      "title": "Trà Oolong",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Trà Oolong"
+        },
+        {
+          "type": "link",
+          "text": "Trà Lài",
+          "href": "/san_pham/tra-cao-cap-tra-lai/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-TRA-LAI_1.webp",
+          "alt": "Trà Lài Déli"
+        }
+      ]
+    },
+    {
+      "title": "Trà Lài",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Trà Lài"
+        },
+        {
+          "type": "link",
+          "text": "Trà Lài Thượng Hạng",
+          "href": "/san_pham/tra-cao-cap-tra-lai-thuong-hang/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-TRA-LAI-THUONG-HANG_1.webp",
+          "alt": "Trà Lài Thượng Hạng Déli"
+        }
+      ]
+    },
+    {
+      "title": "Trà Lài Thượng Hạng",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Trà Lài Thượng Hạng"
+        },
+        {
+          "type": "link",
+          "text": "Trà Oolong Nướng",
+          "href": "/san_pham/tra-cao-cap-tra-oolong-nuong/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-TRA-OOLONG-NUONG_1.webp",
+          "alt": "Trà Oolong Nướng Déli"
+        }
+      ]
+    },
+    {
+      "title": "Trà Oolong Nướng",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Trà Oolong Nướng"
+        },
+        {
+          "type": "link",
+          "text": "Hồng Trà",
+          "href": "/san_pham/tra-cao-cap-hong-tra/#deli-product-detail"
+        },
+        {
+          "type": "image",
+          "src": "/images/SAN-PHAM-HONG-TRA_1.webp",
+          "alt": "Hồng Trà Déli"
+        }
+      ]
+    },
+    {
+      "title": "Hồng Trà",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Hồng Trà"
+        }
+      ]
+    },
+    {
+      "title": "Nhận tư vấn ngay",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Nhận tư vấn ngay"
+        },
+        {
+          "type": "text",
+          "text": "Đội ngũ Déli luôn sẵn sàng đồng hành cùng bạntrong phát triển menu,"
+        },
+        {
+          "type": "text",
+          "text": "tối ưu vận hành và xây dựnggiải pháp phù hợp cho mô hình F&B của bạn."
+        },
+        {
+          "type": "link",
+          "text": "LIÊN HỆ NGAY",
+          "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjExMDk3IiwidG9nZ2xlIjpmYWxzZX0%3D"
+        },
+        {
+          "type": "image",
+          "src": "/images/Trangsanpham_hinh_nuoc_form_lien_he.webp",
+          "alt": ""
+        }
+      ]
+    }
+  ],
+  "hasForm": false
+}
