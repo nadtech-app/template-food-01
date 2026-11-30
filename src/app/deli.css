@@ -1,5 +1,16 @@
-@import "tailwindcss";
-@theme { --font-sans: "Montserrat", sans-serif; --color-deli: #3d5700; --color-gold: #faa624; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: #fff; color: #333; font-family: "Montserrat", sans-serif; font-size: 15px; }
-img { max-width: 100%; }
+/* Tailwind without preflight: the mirrored Elementor/Astra CSS owns the base styles. */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+.nad-credit {
+  padding: 12px 16px;
+  text-align: center;
+  font-family: Montserrat, sans-serif;
+  font-size: 13px;
+  color: #fff;
+  background: #1f1f1f;
+}
+.nad-credit a { color: inherit; font-weight: 600; text-decoration: underline; }
+
+/* Cloudflare-decoded email inherited the list colour on the original; our plain mailto needs it explicitly. */
+.elementor-location-footer .elementor-icon-list-text a { color: inherit; }
