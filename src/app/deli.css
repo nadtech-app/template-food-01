@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@theme { --font-sans: "Montserrat", sans-serif; --color-deli: #3d5700; --color-gold: #faa624; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fff; color: #333; font-family: "Montserrat", sans-serif; font-size: 15px; }
+img { max-width: 100%; }

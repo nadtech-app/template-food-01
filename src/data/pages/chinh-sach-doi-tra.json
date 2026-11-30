@@ -1,0 +1,47 @@
+{
+  "slug": "chinh-sach-doi-tra",
+  "title": "Chính sách đổi trả - Déli",
+  "description": "1. Điều kiện:",
+  "lang": "vi",
+  "sections": [
+    {
+      "title": "Chính Sách Đổi Trả",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Chính Sách Đổi Trả"
+        },
+        {
+          "type": "text",
+          "text": "1. Điều kiện:"
+        },
+        {
+          "type": "text",
+          "text": "Quý Khách hàng cần kiểm tra trạng thái hàng hóa và có thể thay đổi hàng hóa / trả lại hàng hóa ngay tại điểm giao / nhận hàng trong các trường hợp sau:"
+        },
+        {
+          "type": "text",
+          "text": "*** Khách hàng tự động lưu các thông tin này đều phải được khách hàng phản hồi ngay lập tức với nhân viên giao hàng để xác thực. Khách hàng vui lòng cung cấp giấy tờ, hình ảnh liên quan chứng minh sự thiếu sót trên để hoàn thành công việc hoàn trả / đổi trả hàng hóa."
+        },
+        {
+          "type": "text",
+          "text": "2. Quy tắc thanh toán"
+        },
+        {
+          "type": "text",
+          "text": "Khách hàng có thể chọn một trong hai định thức dưới đây:"
+        },
+        {
+          "type": "text",
+          "text": "3. Quy định về thời gian thông báo và gửi sản phẩm trả lại"
+        },
+        {
+          "type": "text",
+          "text": "Trong trường hợp Quý Khách có ý kiến đóng góp / khiếu nại liên quan đến chất lượng sản phẩm, Quý Khách vui lòng liên hệ Hotline Déli – Thế giới nguyên liệu Trà sữa – 0859.571.638"
+        }
+      ]
+    }
+  ],
+  "hasForm": false
+}

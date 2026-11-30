@@ -1,0 +1,35 @@
+{
+  "slug": "chinh-sach-thanh-toan",
+  "title": "Chính sách thanh toán - Déli",
+  "description": "Các Hình Thức Thanh Toán",
+  "lang": "vi",
+  "sections": [
+    {
+      "title": "Chính Sách Thanh Toán",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Chính Sách Thanh Toán"
+        },
+        {
+          "type": "text",
+          "text": "Các Hình Thức Thanh Toán"
+        },
+        {
+          "type": "text",
+          "text": "1. Khách hàng có thể lựa chọn hình thức thanh toán khi nhận hàng để thanh toán cho đơn hàng của mình khi mua sản phẩm tại website Déli – Thế giới nguyên liệu Trà sữa"
+        },
+        {
+          "type": "text",
+          "text": "2. Hoặc khách hàng có thể dùng hình thức thanh toán trả trước: là hình thức thanh toán trực tuyến cho đơn hàng, bao gồm:"
+        },
+        {
+          "type": "text",
+          "text": "***Mọi quy định và chính sách thanh toán cụ thể sẽ được chúng tôi cập nhật liên tục để khách hàng dễ nắm bắt và có những trải nghiệm tốt-đơn giản-nhanh nhất về dịch vụ. Không hoàn tiền dưới bất kì hình thức nào nếu không phải lỗi từ nhà cung cấp"
+        }
+      ]
+    }
+  ],
+  "hasForm": false
+}
